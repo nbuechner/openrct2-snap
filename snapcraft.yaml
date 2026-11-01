@@ -1,6 +1,6 @@
 name: openrct2-unofficial
-base: core24
-version: 0.5.6
+base: core26
+version: 0.5.7
 summary: OpenRCT2 is an open-source re-implementation of RollerCoaster Tycoon 2 (RCT2)
 compression: xz
 description: |
@@ -56,10 +56,10 @@ parts:
       - libvorbis-dev
     stage-packages:
       - libcurl4
-      - libzip4
+      - libzip5
       - libsdl2-2.0-0
-      - libbenchmark1.8.3
-      - libflac++10
+      - libbenchmark1.9.1
+      - libflac++11
       - libgzstream0
       - libpng16-16
       - libssl3
