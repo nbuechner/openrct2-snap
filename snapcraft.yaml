@@ -71,6 +71,18 @@ parts:
       - zenity
       - aria2
       - unzip
+    # These libs are also pulled in by 'main'; let 'main' own them to avoid staging conflicts
+    stage:
+      - -usr/lib/*/dri
+      - -usr/lib/*/gbm
+      - -usr/lib/*/libXi.so*
+      - -usr/lib/*/libXrender.so*
+      - -usr/lib/*/libdrm_amdgpu.so*
+      - -usr/lib/*/libdrm_intel.so*
+      - -usr/lib/*/libgbm.so*
+      - -usr/lib/*/libnghttp2.so*
+      - -usr/lib/*/libsasl2.so*
+      - -usr/lib/*/sasl2
     override-build: |
       mkdir -p bin/
       cd bin
